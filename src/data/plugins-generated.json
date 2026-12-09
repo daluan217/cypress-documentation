@@ -37,8 +37,8 @@
     },
     "Cypress React": {
       "npm": "@cypress/react",
-      "version": "10.0.1",
-      "lastPublished": "2026-09-28T15:53:20.237Z"
+      "version": "10.0.2",
+      "lastPublished": "2026-12-08T23:22:18.870Z"
     },
     "Cypress Svelte": {
       "npm": "@cypress/svelte",
@@ -48,8 +48,8 @@
     },
     "Cypress Vue": {
       "npm": "@cypress/vue",
-      "version": "7.0.1",
-      "lastPublished": "2026-09-28T15:51:40.105Z",
+      "version": "7.0.2",
+      "lastPublished": "2026-12-08T23:22:07.150Z",
       "cypressVersion": ">=7.0.0"
     },
     "cypress-ct-custom-devserver": {
@@ -78,8 +78,8 @@
     },
     "@cypress/webpack-dev-server": {
       "npm": "@cypress/webpack-dev-server",
-      "version": "6.2.3",
-      "lastPublished": "2026-12-02T23:09:22.898Z",
+      "version": "6.2.5",
+      "lastPublished": "2026-12-05T06:25:41.587Z",
       "cypressVersion": ">=15.0.0"
     },
     "cypress-ai-vitals": {
@@ -107,14 +107,14 @@
     },
     "eslint-plugin-cypress": {
       "npm": "eslint-plugin-cypress",
-      "version": "7.2.0",
-      "lastPublished": "2026-11-22T19:43:36.663Z",
-      "cypressVersion": "^16.3.0"
+      "version": "7.2.1",
+      "lastPublished": "2026-12-08T19:45:41.391Z",
+      "cypressVersion": "^16.5.1"
     },
     "TypeScript": {
       "npm": "cypress",
-      "version": "16.5.0",
-      "lastPublished": "2026-12-01T15:09:25.427Z"
+      "version": "16.5.1",
+      "lastPublished": "2026-12-08T17:43:19.049Z"
     },
     "cypress-codegen": {
       "npm": "cypress-codegen",
@@ -316,9 +316,9 @@
     },
     "cypress-har-generator": {
       "npm": "@neuralegion/cypress-har-generator",
-      "version": "5.22.10",
-      "lastPublished": "2026-12-02T10:55:17.369Z",
-      "cypressVersion": ">=4.4.1 <12.12.0 || >=12.17.0"
+      "version": "6.0.0",
+      "lastPublished": "2026-12-03T14:34:47.385Z",
+      "cypressVersion": ">=15.10.0"
     },
     "cypress-intercept-formdata": {
       "npm": "cypress-intercept-formdata",
@@ -448,8 +448,8 @@
     },
     "allure-cypress": {
       "npm": "allure-cypress",
-      "version": "3.15.0",
-      "lastPublished": "2026-11-17T11:41:49.575Z",
+      "version": "3.16.0",
+      "lastPublished": "2026-12-04T15:03:44.209Z",
       "cypressVersion": ">=12.17.4"
     },
     "cypress-failed-log": {
@@ -499,20 +499,20 @@
     },
     "cypress-qase-reporter": {
       "npm": "cypress-qase-reporter",
-      "version": "3.9.0",
-      "lastPublished": "2026-11-04T11:54:24.341Z",
+      "version": "3.12.1",
+      "lastPublished": "2026-12-08T16:04:00.156Z",
       "cypressVersion": ">=13.0.0 <17.0.0"
     },
     "Applitools": {
       "npm": "@applitools/eyes-cypress",
-      "version": "3.67.2",
-      "lastPublished": "2026-12-01T11:36:22.042Z",
+      "version": "3.68.1",
+      "lastPublished": "2026-12-03T20:37:41.090Z",
       "cypressVersion": "^9.7"
     },
     "Argos": {
       "npm": "@argos-ci/cypress",
-      "version": "8.0.2",
-      "lastPublished": "2026-12-02T21:05:24.589Z",
+      "version": "8.0.3",
+      "lastPublished": "2026-12-06T17:27:08.597Z",
       "cypressVersion": ">=12 <17"
     },
     "Happo": {
@@ -621,8 +621,8 @@
     },
     "cypress-mailosaur": {
       "npm": "cypress-mailosaur",
-      "version": "5.0.0",
-      "lastPublished": "2026-02-17T16:49:55.537Z",
+      "version": "5.2.0",
+      "lastPublished": "2026-12-05T13:24:38.485Z",
       "cypressVersion": ">= 15.0.0"
     },
     "cypress-mailpit": {
@@ -685,8 +685,8 @@
     },
     "Nx": {
       "npm": "@nx/cypress",
-      "version": "24.1.0",
-      "lastPublished": "2026-11-27T00:09:23.180Z",
+      "version": "24.1.1",
+      "lastPublished": "2026-12-03T22:52:05.242Z",
       "cypressVersion": ">= 13 < 17"
     },
     "cypress-real-events": {
